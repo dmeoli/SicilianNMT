@@ -16,6 +16,10 @@ the first neural machine translator for the Sicilian language
 pipeline with maintained, CPU-only tooling and adds a reproducible dataset,
 an evaluation harness, and baselines.
 
+The final model of this repository serves the six directions among Sicilian, Italian and English
+on [Napizia Translate](https://translate.napizia.com/cgi-bin/nllb-sicula.pl), Eryk Wdowiak's
+public translator.
+
 His original system (training scripts, Perl tokenizer, web app) is in
 [`ewdowiak/Sicilian_Translator`](https://github.com/ewdowiak/Sicilian_Translator); his 2021
 presentation of it is kept in `eryks-old-stuff/presentation/`.
